@@ -13,7 +13,7 @@ Hoàng Anh. student at PTIT, dev at REBE Tech. mostly writing Rust, C++, and Pyt
 ## stack
 
 - **languages**: Rust, C++, C, C#, Python, TypeScript, JavaScript, SQL
-- **systems / re**: Win32, WGC, D3D11, IDA, Ghidra, x64dbg, DIE, Wireshark
+- **systems / re**: Windows, IDA, Ghidra, x64dbg, DIE, Wireshark, Burp Suite, pwntools
 - **vision / ml**: PyTorch, ONNX, YOLO, CUDA
 - **app / db**: Slint, Next.js, Prisma, PostgreSQL
 - **tools**: CMake, Docker, Git, Linux, PowerShell
