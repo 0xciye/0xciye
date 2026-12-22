@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="244" viewBox="0 0 900 244" role="img" aria-labelledby="chart-title chart-desc">
   <title id="chart-title">last 31 days</title>
-  <desc id="chart-desc">0xciye recorded 223 GitHub contributions from Nov 21 to Dec 21, with a total of 653 over the past year. Peak day was 2026-11-29 with 48 contributions.</desc>
+  <desc id="chart-desc">0xciye recorded 221 GitHub contributions from Nov 22 to Dec 22, with a total of 652 over the past year. Peak day was 2026-11-29 with 48 contributions.</desc>
   <defs>
     <clipPath id="plotClip">
       <rect x="50" y="64" width="820" height="138" />
@@ -17,14 +17,14 @@
   <rect x="0.5" y="0.5" width="899" height="243" fill="#fdfdfb" stroke="#e4e0d8" />
 
   <text x="28" y="34" class="serif-title">last 31 days</text>
-  <text x="872" y="34" text-anchor="end" class="meta">223 / 31d  ·  peak 48 (Nov 29)  ·  653 / yr</text>
+  <text x="872" y="34" text-anchor="end" class="meta">221 / 31d  ·  peak 48 (Nov 29)  ·  652 / yr</text>
 
   <g>
     <line x1="52" y1="200.00" x2="868" y2="200.00" stroke="#c8c2b6" stroke-width="1" />
     <line x1="52" y1="156.00" x2="868" y2="156.00" stroke="#ece8df" stroke-width="1" />
     <line x1="52" y1="112.00" x2="868" y2="112.00" stroke="#ece8df" stroke-width="1" />
     <line x1="52" y1="68.00" x2="868" y2="68.00" stroke="#ece8df" stroke-width="1" />
-    <line x1="269.60" y1="94.40" x2="269.60" y2="200.00" stroke="#a82634" stroke-width="1" stroke-dasharray="2 3" opacity="0.55" />
+    <line x1="242.40" y1="94.40" x2="242.40" y2="200.00" stroke="#a82634" stroke-width="1" stroke-dasharray="2 3" opacity="0.55" />
   </g>
 
   <g>
@@ -32,55 +32,54 @@
     <text x="40" y="159.50" text-anchor="end" class="tick">20</text>
     <text x="40" y="115.50" text-anchor="end" class="tick">40</text>
     <text x="40" y="71.50" text-anchor="end" class="tick">60</text>
-    <text x="52.00" y="222" text-anchor="middle" class="tick">Nov 21</text>
-    <text x="160.80" y="222" text-anchor="middle" class="tick">25</text>
-    <text x="269.60" y="222" text-anchor="middle" class="tick">29</text>
-    <text x="324.00" y="222" text-anchor="middle" class="tick-strong">Dec 1</text>
-    <text x="378.40" y="222" text-anchor="middle" class="tick">3</text>
-    <text x="487.20" y="222" text-anchor="middle" class="tick">7</text>
-    <text x="596.00" y="222" text-anchor="middle" class="tick">11</text>
-    <text x="704.80" y="222" text-anchor="middle" class="tick">15</text>
-    <text x="813.60" y="222" text-anchor="middle" class="tick">19</text>
-    <text x="868.00" y="222" text-anchor="middle" class="tick">21</text>
+    <text x="52.00" y="222" text-anchor="middle" class="tick">Nov 22</text>
+    <text x="160.80" y="222" text-anchor="middle" class="tick">26</text>
+    <text x="296.80" y="222" text-anchor="middle" class="tick-strong">Dec 1</text>
+    <text x="378.40" y="222" text-anchor="middle" class="tick">4</text>
+    <text x="487.20" y="222" text-anchor="middle" class="tick">8</text>
+    <text x="596.00" y="222" text-anchor="middle" class="tick">12</text>
+    <text x="704.80" y="222" text-anchor="middle" class="tick">16</text>
+    <text x="813.60" y="222" text-anchor="middle" class="tick">20</text>
+    <text x="868.00" y="222" text-anchor="middle" class="tick">22</text>
   </g>
 
   <g clip-path="url(#plotClip)">
-    <path d="M 52.00 197.80 C 61.07 198.53, 70.13 200.00, 79.20 200.00 C 88.27 200.00, 97.33 200.00, 106.40 200.00 C 115.47 200.00, 124.53 200.00, 133.60 200.00 C 142.67 200.00, 151.73 158.20, 160.80 158.20 C 169.87 158.20, 178.93 197.80, 188.00 197.80 C 197.07 197.80, 206.13 164.80, 215.20 164.80 C 224.27 164.80, 233.33 193.40, 242.40 193.40 C 251.47 193.40, 260.53 94.40, 269.60 94.40 C 278.67 94.40, 287.73 114.57, 296.80 131.80 C 305.87 149.03, 314.93 195.60, 324.00 197.80 C 333.07 200.00, 342.13 200.00, 351.20 200.00 C 360.27 200.00, 369.33 197.80, 378.40 197.80 C 387.47 197.80, 396.53 197.80, 405.60 197.80 C 414.67 197.80, 423.73 197.80, 432.80 197.80 C 441.87 197.80, 450.93 200.00, 460.00 200.00 C 469.07 200.00, 478.13 194.50, 487.20 186.80 C 496.27 179.10, 505.33 153.80, 514.40 153.80 C 523.47 153.80, 532.53 182.52, 541.60 186.80 C 550.67 191.08, 559.73 190.19, 568.80 191.20 C 577.87 192.21, 586.93 195.60, 596.00 195.60 C 605.07 195.60, 614.13 186.80, 623.20 186.80 C 632.27 186.80, 641.33 200.00, 650.40 200.00 C 659.47 200.00, 668.53 195.60, 677.60 195.60 C 686.67 195.60, 695.73 200.00, 704.80 200.00 C 713.87 200.00, 722.93 198.53, 732.00 193.40 C 741.07 188.27, 750.13 169.20, 759.20 169.20 C 768.27 169.20, 777.33 184.60, 786.40 184.60 C 795.47 184.60, 804.53 173.60, 813.60 173.60 C 822.67 173.60, 831.73 173.60, 840.80 175.80 C 849.87 178.00, 858.93 183.13, 868.00 186.80 L 868.00 200.00 L 52.00 200.00 Z" fill="#161514" fill-opacity="0.06" />
-    <path d="M 52.00 197.80 C 61.07 198.53, 70.13 200.00, 79.20 200.00 C 88.27 200.00, 97.33 200.00, 106.40 200.00 C 115.47 200.00, 124.53 200.00, 133.60 200.00 C 142.67 200.00, 151.73 158.20, 160.80 158.20 C 169.87 158.20, 178.93 197.80, 188.00 197.80 C 197.07 197.80, 206.13 164.80, 215.20 164.80 C 224.27 164.80, 233.33 193.40, 242.40 193.40 C 251.47 193.40, 260.53 94.40, 269.60 94.40 C 278.67 94.40, 287.73 114.57, 296.80 131.80 C 305.87 149.03, 314.93 195.60, 324.00 197.80 C 333.07 200.00, 342.13 200.00, 351.20 200.00 C 360.27 200.00, 369.33 197.80, 378.40 197.80 C 387.47 197.80, 396.53 197.80, 405.60 197.80 C 414.67 197.80, 423.73 197.80, 432.80 197.80 C 441.87 197.80, 450.93 200.00, 460.00 200.00 C 469.07 200.00, 478.13 194.50, 487.20 186.80 C 496.27 179.10, 505.33 153.80, 514.40 153.80 C 523.47 153.80, 532.53 182.52, 541.60 186.80 C 550.67 191.08, 559.73 190.19, 568.80 191.20 C 577.87 192.21, 586.93 195.60, 596.00 195.60 C 605.07 195.60, 614.13 186.80, 623.20 186.80 C 632.27 186.80, 641.33 200.00, 650.40 200.00 C 659.47 200.00, 668.53 195.60, 677.60 195.60 C 686.67 195.60, 695.73 200.00, 704.80 200.00 C 713.87 200.00, 722.93 198.53, 732.00 193.40 C 741.07 188.27, 750.13 169.20, 759.20 169.20 C 768.27 169.20, 777.33 184.60, 786.40 184.60 C 795.47 184.60, 804.53 173.60, 813.60 173.60 C 822.67 173.60, 831.73 173.60, 840.80 175.80 C 849.87 178.00, 858.93 183.13, 868.00 186.80" fill="none" stroke="#161514" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M 52.00 200.00 C 61.07 200.00, 70.13 200.00, 79.20 200.00 C 88.27 200.00, 97.33 200.00, 106.40 200.00 C 115.47 200.00, 124.53 158.20, 133.60 158.20 C 142.67 158.20, 151.73 197.80, 160.80 197.80 C 169.87 197.80, 178.93 164.80, 188.00 164.80 C 197.07 164.80, 206.13 193.40, 215.20 193.40 C 224.27 193.40, 233.33 94.40, 242.40 94.40 C 251.47 94.40, 260.53 114.57, 269.60 131.80 C 278.67 149.03, 287.73 195.60, 296.80 197.80 C 305.87 200.00, 314.93 200.00, 324.00 200.00 C 333.07 200.00, 342.13 197.80, 351.20 197.80 C 360.27 197.80, 369.33 200.00, 378.40 200.00 C 387.47 200.00, 396.53 200.00, 405.60 200.00 C 414.67 200.00, 423.73 200.00, 432.80 200.00 C 441.87 200.00, 450.93 194.50, 460.00 186.80 C 469.07 179.10, 478.13 153.80, 487.20 153.80 C 496.27 153.80, 505.33 179.83, 514.40 186.80 C 523.47 193.77, 532.53 193.40, 541.60 195.60 C 550.67 197.80, 559.73 200.00, 568.80 200.00 C 577.87 200.00, 586.93 186.80, 596.00 186.80 C 605.07 186.80, 614.13 200.00, 623.20 200.00 C 632.27 200.00, 641.33 200.00, 650.40 200.00 C 659.47 200.00, 668.53 200.00, 677.60 200.00 C 686.67 200.00, 695.73 198.53, 704.80 193.40 C 713.87 188.27, 722.93 169.20, 732.00 169.20 C 741.07 169.20, 750.13 186.80, 759.20 186.80 C 768.27 186.80, 777.33 173.60, 786.40 173.60 C 795.47 173.60, 804.53 174.33, 813.60 175.80 C 822.67 177.27, 831.73 180.57, 840.80 182.40 C 849.87 184.23, 858.93 185.33, 868.00 186.80 L 868.00 200.00 L 52.00 200.00 Z" fill="#161514" fill-opacity="0.06" />
+    <path d="M 52.00 200.00 C 61.07 200.00, 70.13 200.00, 79.20 200.00 C 88.27 200.00, 97.33 200.00, 106.40 200.00 C 115.47 200.00, 124.53 158.20, 133.60 158.20 C 142.67 158.20, 151.73 197.80, 160.80 197.80 C 169.87 197.80, 178.93 164.80, 188.00 164.80 C 197.07 164.80, 206.13 193.40, 215.20 193.40 C 224.27 193.40, 233.33 94.40, 242.40 94.40 C 251.47 94.40, 260.53 114.57, 269.60 131.80 C 278.67 149.03, 287.73 195.60, 296.80 197.80 C 305.87 200.00, 314.93 200.00, 324.00 200.00 C 333.07 200.00, 342.13 197.80, 351.20 197.80 C 360.27 197.80, 369.33 200.00, 378.40 200.00 C 387.47 200.00, 396.53 200.00, 405.60 200.00 C 414.67 200.00, 423.73 200.00, 432.80 200.00 C 441.87 200.00, 450.93 194.50, 460.00 186.80 C 469.07 179.10, 478.13 153.80, 487.20 153.80 C 496.27 153.80, 505.33 179.83, 514.40 186.80 C 523.47 193.77, 532.53 193.40, 541.60 195.60 C 550.67 197.80, 559.73 200.00, 568.80 200.00 C 577.87 200.00, 586.93 186.80, 596.00 186.80 C 605.07 186.80, 614.13 200.00, 623.20 200.00 C 632.27 200.00, 641.33 200.00, 650.40 200.00 C 659.47 200.00, 668.53 200.00, 677.60 200.00 C 686.67 200.00, 695.73 198.53, 704.80 193.40 C 713.87 188.27, 722.93 169.20, 732.00 169.20 C 741.07 169.20, 750.13 186.80, 759.20 186.80 C 768.27 186.80, 777.33 173.60, 786.40 173.60 C 795.47 173.60, 804.53 174.33, 813.60 175.80 C 822.67 177.27, 831.73 180.57, 840.80 182.40 C 849.87 184.23, 858.93 185.33, 868.00 186.80" fill="none" stroke="#161514" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
   </g>
 
   <g>
-    <circle cx="52.00" cy="197.80" r="2.2" fill="#161514"><title>2026-11-21: 1 contribution</title></circle>
-    <circle cx="79.20" cy="200.00" r="1.4" fill="#fdfdfb" stroke="#b8b2a6" stroke-width="0.9"><title>2026-11-22: 0 contributions</title></circle>
-    <circle cx="106.40" cy="200.00" r="1.4" fill="#fdfdfb" stroke="#b8b2a6" stroke-width="0.9"><title>2026-11-23: 0 contributions</title></circle>
-    <circle cx="133.60" cy="200.00" r="1.4" fill="#fdfdfb" stroke="#b8b2a6" stroke-width="0.9"><title>2026-11-24: 0 contributions</title></circle>
-    <circle cx="160.80" cy="158.20" r="2.2" fill="#161514"><title>2026-11-25: 19 contributions</title></circle>
-    <circle cx="188.00" cy="197.80" r="2.2" fill="#161514"><title>2026-11-26: 1 contribution</title></circle>
-    <circle cx="215.20" cy="164.80" r="2.2" fill="#161514"><title>2026-11-27: 16 contributions</title></circle>
-    <circle cx="242.40" cy="193.40" r="2.2" fill="#161514"><title>2026-11-28: 3 contributions</title></circle>
-    <circle cx="269.60" cy="94.40" r="4" fill="#a82634" stroke="#fdfdfb" stroke-width="1.5"><title>2026-11-29: 48 contributions</title></circle>
-    <text x="269.60" y="84.40" text-anchor="middle" class="peak-label">48</text>
-    <circle cx="296.80" cy="131.80" r="2.2" fill="#161514"><title>2026-11-30: 31 contributions</title></circle>
-    <circle cx="324.00" cy="197.80" r="2.2" fill="#161514"><title>2026-12-01: 1 contribution</title></circle>
-    <circle cx="351.20" cy="200.00" r="1.4" fill="#fdfdfb" stroke="#b8b2a6" stroke-width="0.9"><title>2026-12-02: 0 contributions</title></circle>
-    <circle cx="378.40" cy="197.80" r="2.2" fill="#161514"><title>2026-12-03: 1 contribution</title></circle>
-    <circle cx="405.60" cy="197.80" r="2.2" fill="#161514"><title>2026-12-04: 1 contribution</title></circle>
-    <circle cx="432.80" cy="197.80" r="2.2" fill="#161514"><title>2026-12-05: 1 contribution</title></circle>
-    <circle cx="460.00" cy="200.00" r="1.4" fill="#fdfdfb" stroke="#b8b2a6" stroke-width="0.9"><title>2026-12-06: 0 contributions</title></circle>
-    <circle cx="487.20" cy="186.80" r="2.2" fill="#161514"><title>2026-12-07: 6 contributions</title></circle>
-    <circle cx="514.40" cy="153.80" r="2.2" fill="#161514"><title>2026-12-08: 21 contributions</title></circle>
-    <circle cx="541.60" cy="186.80" r="2.2" fill="#161514"><title>2026-12-09: 6 contributions</title></circle>
-    <circle cx="568.80" cy="191.20" r="2.2" fill="#161514"><title>2026-12-10: 4 contributions</title></circle>
-    <circle cx="596.00" cy="195.60" r="2.2" fill="#161514"><title>2026-12-11: 2 contributions</title></circle>
-    <circle cx="623.20" cy="186.80" r="2.2" fill="#161514"><title>2026-12-12: 6 contributions</title></circle>
-    <circle cx="650.40" cy="200.00" r="1.4" fill="#fdfdfb" stroke="#b8b2a6" stroke-width="0.9"><title>2026-12-13: 0 contributions</title></circle>
-    <circle cx="677.60" cy="195.60" r="2.2" fill="#161514"><title>2026-12-14: 2 contributions</title></circle>
-    <circle cx="704.80" cy="200.00" r="1.4" fill="#fdfdfb" stroke="#b8b2a6" stroke-width="0.9"><title>2026-12-15: 0 contributions</title></circle>
-    <circle cx="732.00" cy="193.40" r="2.2" fill="#161514"><title>2026-12-16: 3 contributions</title></circle>
-    <circle cx="759.20" cy="169.20" r="2.2" fill="#161514"><title>2026-12-17: 14 contributions</title></circle>
-    <circle cx="786.40" cy="184.60" r="2.2" fill="#161514"><title>2026-12-18: 7 contributions</title></circle>
-    <circle cx="813.60" cy="173.60" r="2.2" fill="#161514"><title>2026-12-19: 12 contributions</title></circle>
-    <circle cx="840.80" cy="175.80" r="2.2" fill="#161514"><title>2026-12-20: 11 contributions</title></circle>
-    <circle cx="868.00" cy="186.80" r="2.2" fill="#161514"><title>2026-12-21: 6 contributions</title></circle>
+    <circle cx="52.00" cy="200.00" r="1.4" fill="#fdfdfb" stroke="#b8b2a6" stroke-width="0.9"><title>2026-11-22: 0 contributions</title></circle>
+    <circle cx="79.20" cy="200.00" r="1.4" fill="#fdfdfb" stroke="#b8b2a6" stroke-width="0.9"><title>2026-11-23: 0 contributions</title></circle>
+    <circle cx="106.40" cy="200.00" r="1.4" fill="#fdfdfb" stroke="#b8b2a6" stroke-width="0.9"><title>2026-11-24: 0 contributions</title></circle>
+    <circle cx="133.60" cy="158.20" r="2.2" fill="#161514"><title>2026-11-25: 19 contributions</title></circle>
+    <circle cx="160.80" cy="197.80" r="2.2" fill="#161514"><title>2026-11-26: 1 contribution</title></circle>
+    <circle cx="188.00" cy="164.80" r="2.2" fill="#161514"><title>2026-11-27: 16 contributions</title></circle>
+    <circle cx="215.20" cy="193.40" r="2.2" fill="#161514"><title>2026-11-28: 3 contributions</title></circle>
+    <circle cx="242.40" cy="94.40" r="4" fill="#a82634" stroke="#fdfdfb" stroke-width="1.5"><title>2026-11-29: 48 contributions</title></circle>
+    <text x="242.40" y="84.40" text-anchor="middle" class="peak-label">48</text>
+    <circle cx="269.60" cy="131.80" r="2.2" fill="#161514"><title>2026-11-30: 31 contributions</title></circle>
+    <circle cx="296.80" cy="197.80" r="2.2" fill="#161514"><title>2026-12-01: 1 contribution</title></circle>
+    <circle cx="324.00" cy="200.00" r="1.4" fill="#fdfdfb" stroke="#b8b2a6" stroke-width="0.9"><title>2026-12-02: 0 contributions</title></circle>
+    <circle cx="351.20" cy="197.80" r="2.2" fill="#161514"><title>2026-12-03: 1 contribution</title></circle>
+    <circle cx="378.40" cy="200.00" r="1.4" fill="#fdfdfb" stroke="#b8b2a6" stroke-width="0.9"><title>2026-12-04: 0 contributions</title></circle>
+    <circle cx="405.60" cy="200.00" r="1.4" fill="#fdfdfb" stroke="#b8b2a6" stroke-width="0.9"><title>2026-12-05: 0 contributions</title></circle>
+    <circle cx="432.80" cy="200.00" r="1.4" fill="#fdfdfb" stroke="#b8b2a6" stroke-width="0.9"><title>2026-12-06: 0 contributions</title></circle>
+    <circle cx="460.00" cy="186.80" r="2.2" fill="#161514"><title>2026-12-07: 6 contributions</title></circle>
+    <circle cx="487.20" cy="153.80" r="2.2" fill="#161514"><title>2026-12-08: 21 contributions</title></circle>
+    <circle cx="514.40" cy="186.80" r="2.2" fill="#161514"><title>2026-12-09: 6 contributions</title></circle>
+    <circle cx="541.60" cy="195.60" r="2.2" fill="#161514"><title>2026-12-10: 2 contributions</title></circle>
+    <circle cx="568.80" cy="200.00" r="1.4" fill="#fdfdfb" stroke="#b8b2a6" stroke-width="0.9"><title>2026-12-11: 0 contributions</title></circle>
+    <circle cx="596.00" cy="186.80" r="2.2" fill="#161514"><title>2026-12-12: 6 contributions</title></circle>
+    <circle cx="623.20" cy="200.00" r="1.4" fill="#fdfdfb" stroke="#b8b2a6" stroke-width="0.9"><title>2026-12-13: 0 contributions</title></circle>
+    <circle cx="650.40" cy="200.00" r="1.4" fill="#fdfdfb" stroke="#b8b2a6" stroke-width="0.9"><title>2026-12-14: 0 contributions</title></circle>
+    <circle cx="677.60" cy="200.00" r="1.4" fill="#fdfdfb" stroke="#b8b2a6" stroke-width="0.9"><title>2026-12-15: 0 contributions</title></circle>
+    <circle cx="704.80" cy="193.40" r="2.2" fill="#161514"><title>2026-12-16: 3 contributions</title></circle>
+    <circle cx="732.00" cy="169.20" r="2.2" fill="#161514"><title>2026-12-17: 14 contributions</title></circle>
+    <circle cx="759.20" cy="186.80" r="2.2" fill="#161514"><title>2026-12-18: 6 contributions</title></circle>
+    <circle cx="786.40" cy="173.60" r="2.2" fill="#161514"><title>2026-12-19: 12 contributions</title></circle>
+    <circle cx="813.60" cy="175.80" r="2.2" fill="#161514"><title>2026-12-20: 11 contributions</title></circle>
+    <circle cx="840.80" cy="182.40" r="2.2" fill="#161514"><title>2026-12-21: 8 contributions</title></circle>
+    <circle cx="868.00" cy="186.80" r="2.2" fill="#161514"><title>2026-12-22: 6 contributions</title></circle>
   </g>
 </svg>
